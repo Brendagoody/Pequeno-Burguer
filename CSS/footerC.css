@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+
+footer {
+        color:#000000;
+        background-color:#ffffff;
+        border-radius: 700px;
+        /*width: 100%;
+       
+        height: 90px;*/
+        
+    }
+    
+    footer p {
+        padding: 20px;
+        line-height: 30px;
+        text-align: center;
+        font-size: 16px;
+        font-family: 'Titan One';
+        border-radius: 300px;
+        color: red;
+        text-shadow: rgba(255, 255, 255, 0.829) 3px -3px, rgba(255, 255, 255, 0.829) -3px 3px,rgba(255, 255, 255, 0.829) 3px 3px, rgba(255, 255, 255, 0.829) -3px -3px;
+        background-color: rgb(255, 187, 0);
+    }

@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+body{
+background-color: rgb(253, 231, 108);
+}
+
+nav ul {
+    padding: 0px;
+    margin: 0px;
+    list-style: none; /*removendo formato de lista*/
+    display: flex;
+    justify-content: space-between;
+    margin-top: 120px;
+}
+
+nav ul li {
+    display: inline; /*ordem em linha*/
+    /*background-color:rgba(255, 120, 120, 0.664);*/
+    border-radius: 700px; 
+    margin-top: -60px;
+    
+}
+
+nav ul li a {
+    color: #FFFFFF;
+    font-style: bold;
+    font-size: 25px;
+    color:rgb(248, 43, 43);
+    text-shadow: #ffffff 4px -4px, #ffffff -4px 4px, #ffffff 4px 4px, #ffffff -4px -4px;
+    padding: 15px 20px;
+    font-family: 'Titan One';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap; 
+    margin-top: 50px;
+    margin: 95px; 
+    text-decoration: none; /*retira os topicos da lista*//*retira os topicos da lista*/
+}
+    
+nav ul li a:hover{
+    transform: scale(1.1);
+    background-color: rgba(120, 212, 255, 0.829);
+    border-radius: 100px}
+
+    #pq h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-style: bold;
+        font-size: 25px;
+        color:rgb(248, 43, 43);
+        text-shadow: #ffffff 4px -4px, #ffffff -4px 4px, #ffffff 4px 4px, #ffffff -4px -4px;
+        padding: 15px 20px;
+        font-family: 'Titan One';
+    }
+    #pens img {
+        display: flex;
+        margin-left: 550px;
+        width: 200px;
+        margin-top: 1px;
+        border-radius: 300px;
+    }
+    #pq p{
+        
+        width: 700px;
+        background-color: rgba(120, 212, 255, 0.829);
+        margin-left: 300px;
+        text-align: center;
+        font-style: bold;
+        font-size: 25px;
+        color:rgb(0, 0, 0);;
+        text-shadow: #ffffff 1px -1px, #ffffff -1px 1px, #ffffff 1px 1px, #ffffff -1px -1px;
+        padding: 15px 20px;
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        border-radius: 20px;
+    }
+
+    #pq img {
+        margin-left: 210px;
+        width: 900px;
+        margin-top: 1px;
+        border-radius: 300px;
+
+    }
+    /* INSTAGRAM */
+
+    #insta a {
+        color: #FFFFFF;
+        font-style: bold;
+        font-size: 25px;
+        color:rgb(248, 43, 43);
+        text-shadow: #ffffff 4px -4px, #ffffff -4px 4px, #ffffff 4px 4px, #ffffff -4px -4px;
+        padding: 15px 20px;
+        font-family: 'Titan One';
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        text-decoration: none; 
+    }

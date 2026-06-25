@@ -1,0 +1,59 @@
+
+/*cabeçalho*/
+
+header{
+    background-color: rgba(120, 212, 255, 0.829);
+    margin-left: 70px;
+    position: sticky;
+    top: 10px;
+    width: 1200px;
+    z-index: 99;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    border-radius:  100px;
+    }
+
+/*logotipo*/
+#logo img {
+    text-align: center;
+    width: 100px;
+    margin-top: 1px; }
+    #logo img:hover {
+        transform: scale(1.1);}
+
+/*urso*/
+#urso img { 
+    grid-template-rows: auto;
+    text-align: center;
+    width: 70px;
+    margin-top: 1px;
+    padding: 20px;}
+        #urso img:hover {
+            transform: scale(1.1);
+            background-color: rgb(253, 231, 108);
+            border-radius: 90px}
+
+/*login*/
+#login img {
+    grid-template-rows: auto;
+    text-align: center;
+    width: 100px;
+    margin-top: 1px;   }
+        #login img:hover {
+            transform: scale(1.1);
+            background-color: rgb(253, 231, 108);
+            border-radius: 100%}
+
+/*carrinho de compras*/
+#carrinho img {
+    grid-template-rows: auto;
+    text-align: center;
+    width: 100px;
+    margin-top: 1px;}
+        #carrinho:hover {
+            transform: scale(1.1);
+            background-color: rgb(253, 231, 108);
+            color: #000000;
+            border-radius: 100%}
+
